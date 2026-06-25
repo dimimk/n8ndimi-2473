@@ -16,6 +16,8 @@ import {
   ExternalLink,
   Star,
   Mic,
+  Car,
+  MessageCircle,
 } from "lucide-react";
 
 // ─── Animated counter hook ───────────────────────────────────────────────────
@@ -129,6 +131,17 @@ const automations = [
     glow: "rgba(249,115,22,0.2)",
     platforms: [],
   },
+  {
+    icon: <Car size={28} />,
+    tag: "Importação Auto + IA",
+    title: "Scraping de Carros & Análise de Investimento",
+    description:
+      "Para stands que importam carros do estrangeiro: a automação faz scraping do StandVirtual e de sites internacionais, a IA analisa valores e características de cada viatura e sinaliza por WhatsApp os melhores negócios de investimento.",
+    features: ["Scraping StandVirtual + sites estrangeiros", "Análise de valor e características por IA", "Deteção de oportunidades de investimento", "Sinalização via WhatsApp"],
+    color: "#3B82F6",
+    glow: "rgba(59,130,246,0.2)",
+    platforms: [<MessageCircle size={14} key="wa" />],
+  },
 ];
 
 // ─── Nav ──────────────────────────────────────────────────────────────────────
@@ -203,7 +216,7 @@ function Stats() {
   return (
     <section className="stats-section" ref={ref}>
       <div className="stats-grid">
-        <StatCard value={6} suffix="+" label="Automações Ativas" start={inView} />
+        <StatCard value={7} suffix="+" label="Automações Ativas" start={inView} />
         <StatCard value={24} suffix="/7" label="Funcionam Sempre" start={inView} />
         <StatCard value={95} suffix="%" label="Redução de Tarefas Manuais" start={inView} />
         <StatCard value={100} suffix="%" label="Personalizável" start={inView} />
